@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Lexus Northshore",
-  "generated_at": "2026-11-18T14:20:57",
-  "vehicle_count": 78,
+  "generated_at": "2026-12-10T01:04:29",
+  "vehicle_count": 82,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -160,23 +160,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus ES 350 Premium",
+      "name": "2026 Lexus ES Hybrid 350 Premium",
       "vin": "JTHBGCD17T2001565",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/f43aa79a33e8.html",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/c5ee622fc2e0.html",
       "year": 2026,
       "make": "Lexus",
-      "model": "ES",
+      "model": "ES Hybrid",
       "condition": "new",
       "price": 66283.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus ES 350 Premium",
+      "name": "2026 Lexus ES Hybrid 350 Premium",
       "vin": "JTHBGCD13T2006469",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/2718dd38f115.html",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/f90c1b21d8b4.html",
       "year": 2026,
       "make": "Lexus",
-      "model": "ES",
+      "model": "ES Hybrid",
       "condition": "new",
       "price": 66283.0,
       "price_currency": "CAD"
@@ -204,50 +204,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus IS 350 F SPORT 3",
-      "vin": "JTHGZ1E28T5053040",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/fd00e59c8a07.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "IS",
-      "condition": "new",
-      "price": 70410.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus LX 700H Luxury Package",
-      "vin": "JTJGD7CX1T4022782",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/c927d895a57c.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "LX",
-      "condition": "new",
-      "price": 151673.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus LX 700H Luxury Package",
-      "vin": "JTJGD7CX7T4023094",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/22a27ea70d79.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "LX",
-      "condition": "new",
-      "price": 153228.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus NX Hybrid 350H Premium",
-      "vin": "2T2GKCEZ7TC082316",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/58aa11816a5f.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "NX Hybrid",
-      "condition": "new",
-      "price": 61068.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Lexus NX Hybrid 350H Premium",
       "vin": "2T2GKCEZ2TC085642",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/2bb02b785cd8.html",
@@ -259,20 +215,53 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus NX Hybrid 350H F SPORT 2",
-      "vin": "2T2KKCEZ3TC086812",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/443f65ccf255.html",
+      "name": "2026 Lexus NX Hybrid 350H Premium",
+      "vin": "2T2GKCEZ3TC087187",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/fb6db01e4666.html",
       "year": 2026,
       "make": "Lexus",
       "model": "NX Hybrid",
       "condition": "new",
-      "price": 69235.0,
+      "price": 58863.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus NX Hybrid 350H Premium",
+      "vin": "2T2GKCEZXTC086943",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/9beef62b1dc1.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "NX Hybrid",
+      "condition": "new",
+      "price": 59513.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus NX Hybrid 350H Premium",
+      "vin": "2T2GKCEZXTC087381",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/dceccfa62f74.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "NX Hybrid",
+      "condition": "new",
+      "price": 58863.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus NX Hybrid 350H Luxury",
+      "vin": "2T2GKCEZ1TC087799",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/9cffb68796e3.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "NX Hybrid",
+      "condition": "new",
+      "price": 65208.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Lexus NX Plug-in Hybrid 450H+ Executive",
-      "vin": "JTJHKCFZ6T2104759",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/a1fc1118ef77.html",
+      "vin": "JTJHKCFZ0T2109620",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/d6c4c4ed1e46.html",
       "year": 2026,
       "make": "Lexus",
       "model": "NX Plug-In Hybrid",
@@ -282,8 +271,8 @@
     },
     {
       "name": "2026 Lexus NX Plug-in Hybrid 450H+ Ultra Premium",
-      "vin": "JTJHKCFZ6T2107550",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/b92f2f1f31c5.html",
+      "vin": "JTJHKCFZ7T2112045",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/c2b6fe9c706d.html",
       "year": 2026,
       "make": "Lexus",
       "model": "NX Plug-In Hybrid",
@@ -293,8 +282,8 @@
     },
     {
       "name": "2026 Lexus NX Plug-in Hybrid 450H+ Ultra Premium",
-      "vin": "JTJHKCFZ4T2109166",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/f7e7fe32fca9.html",
+      "vin": "JTJHKCFZ4T2112083",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/6c6d6ae5e6d6.html",
       "year": 2026,
       "make": "Lexus",
       "model": "NX Plug-In Hybrid",
@@ -303,14 +292,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus NX Plug-in Hybrid 450H+ Executive",
-      "vin": "JTJHKCFZ4T2108485",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/e290cc13408d.html",
+      "name": "2026 Lexus NX Plug-in Hybrid 450H+ Ultra Premium",
+      "vin": "JTJHKCFZXT2111696",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/55eecd3710a4.html",
       "year": 2026,
       "make": "Lexus",
       "model": "NX Plug-In Hybrid",
       "condition": "new",
-      "price": 79648.0,
+      "price": 63033.0,
       "price_currency": "CAD"
     },
     {
@@ -347,6 +336,61 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Lexus NX 350 Ultra Luxury",
+      "vin": "2T2GGCEZ3TC141198",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/1b04d5578bed.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "NX",
+      "condition": "new",
+      "price": 66880.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus NX 350 Ultra Luxury",
+      "vin": "2T2GGCEZ8TC140855",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/cf7e2889a0e4.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "NX",
+      "condition": "new",
+      "price": 66230.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus NX 350 Luxury",
+      "vin": "2T2GGCEZ2TC143640",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/23fc8137f8d9.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "NX",
+      "condition": "new",
+      "price": 62262.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus RX Hybrid 350H Luxury Package",
+      "vin": "2T2BBMCA6TC131938",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/75ed6f16b40a.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "RX Hybrid",
+      "condition": "new",
+      "price": 74102.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus RX Plug-in Hybrid 450H+ Executive Package",
+      "vin": "JTJCJMGA8T2053678",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/bc771f75222d.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "RX Plug-In Hybrid",
+      "condition": "new",
+      "price": 90428.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Lexus RX 350 Luxury Package",
       "vin": "2T2BAMCA5TC128905",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/f41353c8ee6f.html",
@@ -358,72 +402,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus RX 350H Luxury Package",
-      "vin": "2T2BBMCA6TC131938",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/675b33dbd823.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 74102.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus RX 350H Premium Package",
-      "vin": "2T2BBMCA7TC140065",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/299323939756.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 67338.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus RX 350H Premium Package",
-      "vin": "2T2BBMCA2TC141608",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/729499c53cc1.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 66688.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus RX 350H Premium Package",
-      "vin": "2T2BBMCA1TC142202",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/e3c5cfc66c85.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 66688.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus RX 500H F SPORT Black Line",
-      "vin": "2T2BCMEA1TC026590",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/15bca57503f7.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 92847.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus RX 450H+ Ultra Premium",
-      "vin": "JTJCJMGA3T2051160",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/e69e3692d191.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 82188.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Lexus RX 350 Ultra Luxury",
       "vin": "2T2BAMCA1TC164896",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/0b401cb84dd4.html",
@@ -432,28 +410,6 @@
       "model": "RX",
       "condition": "new",
       "price": 75497.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus RX 350H Ultra Luxury",
-      "vin": "2T2BBMCA7TC161983",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/99652457e88f.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 77607.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus RX 350H Ultra Luxury",
-      "vin": "2T2BBMCA3TC162158",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/24b412e3495a.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "new",
-      "price": 77607.0,
       "price_currency": "CAD"
     },
     {
@@ -509,6 +465,39 @@
       "model": "TX",
       "condition": "new",
       "price": 94442.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus TX 350 Executive Package (7P)",
+      "vin": "5TDAAAB60TS102747",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/9121fca3e255.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "TX",
+      "condition": "new",
+      "price": 83904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus TX 500H F SPORT PERFORMANCE 3",
+      "vin": "5TDABAB63TS032268",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/6d30a0cfde94.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "TX",
+      "condition": "new",
+      "price": 94442.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus TX 500H F SPORT PERFORMANCE 2",
+      "vin": "5TDABAB69TS032081",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/5ada746c905b.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "TX",
+      "condition": "new",
+      "price": 89589.0,
       "price_currency": "CAD"
     },
     {
@@ -575,17 +564,6 @@
       "model": "UX",
       "condition": "new",
       "price": 54202.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus UX 300H Luxury Package",
-      "vin": "JTHUCJDH2T2020238",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/596c3f70f033.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "new",
-      "price": 53552.0,
       "price_currency": "CAD"
     },
     {
@@ -663,17 +641,6 @@
       "model": "UX",
       "condition": "new",
       "price": 48738.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus UX 300H Premium Package",
-      "vin": "JTHUCJDH3T2021088",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/5a5a0385ef36.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "new",
-      "price": 48088.0,
       "price_currency": "CAD"
     },
     {
@@ -755,17 +722,6 @@
     },
     {
       "name": "2026 Lexus UX 300H Premium Package",
-      "vin": "JTHUCJDH0T2022795",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/4c16f0018777.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "new",
-      "price": 48088.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Lexus UX 300H Premium Package",
       "vin": "JTHUCJDH1T2022918",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/c495d156fd30.html",
       "year": 2026,
@@ -798,36 +754,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Lexus ES 350H Premium+",
-      "vin": "JTHBGCD17V2006980",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/922d10db98e8.html",
-      "year": 2027,
+      "name": "2026 Lexus UX 300H Luxury Package",
+      "vin": "JTHUCJDH0T2022988",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/60152954d4c0.html",
+      "year": 2026,
       "make": "Lexus",
-      "model": "ES",
+      "model": "UX",
       "condition": "new",
-      "price": 69388.0,
+      "price": 54202.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Lexus ES 500E Luxury+",
+      "name": "2026 Lexus UX 300H F SPORT 2",
+      "vin": "JTHUCJDHXT2022948",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/22f67c0a330b.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "UX",
+      "condition": "new",
+      "price": 56477.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus UX 300H Luxury Package",
+      "vin": "JTHUCJDH5T2023019",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/dca2b13e3a60.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "UX",
+      "condition": "new",
+      "price": 54202.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Lexus UX 300H Luxury Package",
+      "vin": "JTHUCJDH5T2023120",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/2442d9b62d85.html",
+      "year": 2026,
+      "make": "Lexus",
+      "model": "UX",
+      "condition": "new",
+      "price": 54202.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Lexus ES Electric 500E Luxury+",
       "vin": "JTHBDCD16V2003089",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/6aecd8abc9a8.html",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/13ad6f53210c.html",
       "year": 2027,
       "make": "Lexus",
-      "model": "ES",
+      "model": "ES Electric",
       "condition": "new",
       "price": 80293.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Lexus ES 350H Premium+",
-      "vin": "JTHBGCD19V2007077",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/d0aae0efbf85.html",
+      "name": "2027 Lexus ES Hybrid 300h Premium",
+      "vin": "JTHBGCD1XV2009579",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/3638e0204d8d.html",
       "year": 2027,
       "make": "Lexus",
-      "model": "ES",
+      "model": "ES Hybrid",
       "condition": "new",
-      "price": 69388.0,
+      "price": 65418.0,
       "price_currency": "CAD"
     },
     {
@@ -861,6 +850,61 @@
       "model": "IS",
       "condition": "new",
       "price": 63818.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Lexus LX 600 Premium Package",
+      "vin": "JTJAB7CXXV4107716",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/fddee733875e.html",
+      "year": 2027,
+      "make": "Lexus",
+      "model": "LX",
+      "condition": "new",
+      "price": 128383.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Lexus RX Hybrid 350H Executive Package",
+      "vin": "2T2BBMCA7VC166880",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/d21bda25cfd9.html",
+      "year": 2027,
+      "make": "Lexus",
+      "model": "RX Hybrid",
+      "condition": "new",
+      "price": 82464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Lexus RX Hybrid 350H Luxury Package",
+      "vin": "2T2BBMCA9VC168145",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/e1789c2591ee.html",
+      "year": 2027,
+      "make": "Lexus",
+      "model": "RX Hybrid",
+      "condition": "new",
+      "price": 74463.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Lexus RX Plug-in Hybrid 450H+ Executive Package",
+      "vin": "JTJCJMGA6V2053908",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/b9c8614f343c.html",
+      "year": 2027,
+      "make": "Lexus",
+      "model": "RX Plug-In Hybrid",
+      "condition": "new",
+      "price": 90193.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Lexus RX Plug-in Hybrid 450H+ Ultra Premium",
+      "vin": "JTJCJMGA2V2054683",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/66ee68ef5e4e.html",
+      "year": 2027,
+      "make": "Lexus",
+      "model": "RX Plug-In Hybrid",
+      "condition": "new",
+      "price": 81303.0,
       "price_currency": "CAD"
     }
   ]
