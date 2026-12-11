@@ -1,6 +1,6 @@
 {
   "dealership": "Jim Pattison Lexus Northshore",
-  "generated_at": "2026-12-10T01:04:29",
+  "generated_at": "2026-12-11T00:04:46",
   "vehicle_count": 82,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -479,17 +479,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus TX 500H F SPORT PERFORMANCE 3",
-      "vin": "5TDABAB63TS032268",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/6d30a0cfde94.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "TX",
-      "condition": "new",
-      "price": 94442.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Lexus TX 500H F SPORT PERFORMANCE 2",
       "vin": "5TDABAB69TS032081",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/5ada746c905b.html",
@@ -883,6 +872,17 @@
       "model": "RX Hybrid",
       "condition": "new",
       "price": 74463.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Lexus RX Hybrid 350H Ultra Luxury",
+      "vin": "2T2BBMCA4VC168909",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-lexus-northshore-mirror/new/08cdee819149.html",
+      "year": 2027,
+      "make": "Lexus",
+      "model": "RX Hybrid",
+      "condition": "new",
+      "price": 77964.0,
       "price_currency": "CAD"
     },
     {
